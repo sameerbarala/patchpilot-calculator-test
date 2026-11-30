@@ -3,7 +3,6 @@ def add(a, b):
 
 
 def subtract(a, b):
-    # Intentionally introduced bug
     return a - b
 
 
